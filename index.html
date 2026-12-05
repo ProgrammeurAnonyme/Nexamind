@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMIND, agence digitale</title>
+<meta name="description" content="NEXAMIND, agence de transformation digitale à Lubumbashi : branding, marketing digital, sites web, ERP et applications sur mesure.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: corporate technology, calme et sûr, parle aux dirigeants.
+   IDEA: le tableau de bord d'une entreprise qui passe du papier au digital.
+   PICTURE: une fenêtre d'application (stock) + une publication réseau + une carte de visite, superposées.
+   COLOUR and TYPE: charte NEXAMIND, bleu nuit #101C35, bleu électrique #315CF5, turquoise #00B8A9 ; Montserrat titres, Inter textes.
+   LAYOUT: bandeaux pleine largeur alternant blanc / gris clair / bleu nuit, contenu 1200px. */
+:root{color-scheme:light;--nuit:#101C35;--bleu:#315CF5;--bleu2:#1F47DB;--turq:#00B8A9;--gris:#F0F4FA;--ink:#101C35;--mute:#4A5671;--line:#DCE3EF;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.gris{background:var(--gris)}
+.nuit{background:var(--nuit);color:#fff}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.nuit .lead,.hero .lead{color:#C4CEE4}
+.head{display:grid;gap:14px;margin-bottom:44px;max-width:760px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Montserrat,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--turq);outline-offset:2px}
+.b1{background:var(--bleu);color:#fff}.b1:hover{background:var(--bleu2)}
+.b2{border-color:currentColor;color:inherit;background:transparent}
+.tbd{background:linear-gradient(transparent 60%,rgba(255,200,0,.45) 60%);border-bottom:1px dashed #C99A00}
+.nuit .tbd{background:linear-gradient(transparent 60%,rgba(255,200,0,.35) 60%)}
+
+/* bandeau brouillon */
+.draft{background:#FFF6D6;color:#5A4500;font-size:14px;text-align:center;padding:8px 16px}
+
+/* navigation */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px max(5vw,18px);max-width:1290px}
+nav img{height:30px;width:auto;display:block}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:500}
+nav ul a{text-decoration:none;padding:10px 0}
+nav ul a:hover{color:var(--bleu)}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:960px){nav ul{display:none}}
+
+/* hero */
+.hero{background:var(--nuit);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 30%,rgba(49,92,245,.45),transparent 70%),radial-gradient(40% 50% at 70% 95%,rgba(0,184,169,.25),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,60px);align-items:center}
+.hero .txt{display:grid;gap:22px}
+.hero .tag{font:600 15px Montserrat,sans-serif;color:#8FB0FF}
+.hero .acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.poles{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:#C4CEE4}
+.poles span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--turq);margin-right:8px;vertical-align:1px}
+/* illustration */
+.scene{position:relative;aspect-ratio:1.12;min-height:320px}
+.win{position:absolute;left:0;top:6%;width:82%;background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden}
+.win .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#E8EDF6;font-size:12px;color:var(--mute)}
+.win .bar i{width:10px;height:10px;border-radius:50%;background:#C7D0E0}
+.win .bar b{margin-left:10px;font-weight:600}
+.win .body{display:grid;grid-template-columns:28% 1fr;min-height:0}
+.side{background:var(--nuit);padding:14px 10px;display:grid;gap:8px;align-content:start}
+.side em{display:block;height:8px;border-radius:4px;background:rgba(255,255,255,.18)}
+.side em.on{background:var(--bleu)}
+.main{padding:14px;display:grid;gap:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kpi{background:var(--gris);border-radius:8px;padding:8px}
+.kpi small{display:block;font-size:10px;color:var(--mute)}
+.kpi strong{font:700 clamp(13px,1.6vw,18px) Montserrat,sans-serif}
+.chart{display:flex;align-items:flex-end;gap:6%;height:clamp(70px,10vw,120px);padding:0 4px;border-bottom:1px solid var(--line)}
+.chart span{flex:1;border-radius:4px 4px 0 0;background:var(--bleu);transform-origin:bottom;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+.chart span:nth-child(even){background:#9DB4FF}
+.rows{display:grid;gap:6px}
+.rows div{display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}
+.rows div b{color:var(--turq);font-weight:600}
+.phone{position:absolute;right:0;bottom:0;width:36%;aspect-ratio:.52;background:#0A1226;border-radius:26px;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.45);border:2px solid #2A3654}
+.screen{height:100%;border-radius:18px;background:#fff;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto}
+.screen .top{display:flex;align-items:center;gap:6px;padding:8px;font-size:10px;font-weight:600;color:var(--ink)}
+.screen .top img{width:18px;height:18px;border-radius:50%;background:var(--nuit);padding:3px}
+.post{background:linear-gradient(150deg,var(--bleu),var(--nuit));color:#fff;padding:12px;display:grid;align-content:end;font:700 clamp(11px,1.3vw,15px)/1.2 Montserrat,sans-serif}
+.post small{display:block;font:500 9px Inter,sans-serif;color:#B9CAFF;margin-top:6px}
+.screen .likes{display:flex;gap:10px;white-space:nowrap;overflow:hidden;padding:8px;font-size:10px;color:var(--mute)}
+.card{position:absolute;left:8%;bottom:2%;width:42%;aspect-ratio:1.75;background:#fff;border-radius:10px;box-shadow:0 20px 40px rgba(0,0,0,.35);display:grid;place-items:center;padding:8%;transform:rotate(-6deg)}
+.card img{width:100%;height:auto}
+.card::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12%;background:var(--bleu);border-radius:0 0 10px 10px}
+@keyframes grow{from{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){.chart span{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.scene{max-width:560px;width:100%;margin:0 auto}}
+
+/* besoin → solution → résultat */
+.bsr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:40px}
+.bsr div{border-top:3px solid var(--bleu);padding-top:14px}
+.bsr div:nth-child(3){border-color:var(--turq)}
+.bsr p{color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px Montserrat,sans-serif;color:var(--mute)}
+td:last-child{font-weight:600;color:var(--bleu2)}
+.num{text-align:right;white-space:nowrap}
+.quote{margin-top:36px;font:600 clamp(18px,2vw,22px)/1.4 Montserrat,sans-serif;max-width:52ch}
+
+/* pôles */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pole{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:14px;align-content:start}
+.pole.prio{background:var(--nuit);color:#fff;border-color:var(--nuit)}
+.pole .ico{width:48px;height:48px;border-radius:12px;background:var(--gris);display:grid;place-items:center}
+.pole.prio .ico{background:rgba(255,255,255,.1)}
+.pole .ico svg{width:26px;height:26px;stroke:var(--bleu);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pole.prio .ico svg{stroke:#8FB0FF}
+.pole .val{font-size:15px;color:var(--mute)}
+.pole.prio .val{color:#C4CEE4}
+.pole ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pole li{padding-left:22px;position:relative}
+.pole li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:2px;background:var(--turq)}
+.pill{justify-self:start;font:600 12px Montserrat,sans-serif;background:var(--turq);color:var(--nuit);padding:4px 10px;border-radius:999px}
+@media(max-width:900px){.grid3,.bsr{grid-template-columns:minmax(0,1fr)}}
+
+/* offres */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:16px;grid-template-rows:auto auto auto auto 1fr auto}
+.plan.top{border:2px solid var(--bleu);box-shadow:0 20px 50px rgba(49,92,245,.15)}
+.price{font:800 40px Montserrat,sans-serif;white-space:nowrap}
+.price small{font:500 15px Inter,sans-serif;color:var(--mute)}
+.plan p{color:var(--mute)}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:15px}
+.plan li{display:flex;gap:10px}
+.plan li::before{content:"✓";color:var(--turq);font-weight:700}
+.plan .btn{justify-content:center}
+.terms{margin-top:28px;font-size:14px;color:var(--mute);max-width:90ch}
+.split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;margin-top:72px;align-items:start}
+.pay{background:var(--nuit);color:#fff;border-radius:18px;padding:28px;display:grid;gap:18px}
+.steps{display:flex;height:44px;border-radius:10px;overflow:hidden;font:700 14px Montserrat,sans-serif}
+.steps span{display:grid;place-items:center}
+.pay dl{margin:0;display:grid;gap:10px;font-size:15px}
+.pay dt{font-weight:600}.pay dd{margin:0 0 4px;color:#C4CEE4}
+@media(max-width:900px){.plans,.split{grid-template-columns:minmax(0,1fr)}}
+
+/* secteurs */
+.sect{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sec{background:#fff;border-radius:14px;padding:20px;display:grid;gap:8px;border:1px solid var(--line)}
+.sec.focus{border-color:var(--bleu)}
+.sec h3{font-size:17px}
+.sec p{font-size:15px;color:var(--mute)}
+@media(max-width:1000px){.sect{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sect{grid-template-columns:minmax(0,1fr)}}
+
+/* méthode */
+.method{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;counter-reset:s}
+.method li{counter-increment:s;display:grid;gap:8px;padding-top:56px;position:relative}
+.method li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--bleu);display:grid;place-items:center;font:700 16px Montserrat,sans-serif;color:#fff}
+.method p{color:#C4CEE4;font-size:15px}
+@media(max-width:860px){.method{grid-template-columns:minmax(0,1fr)}}
+
+/* produits */
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.prod{border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:8px;align-content:start}
+.prod h3{font-size:17px;color:var(--bleu2)}
+.prod p{font-size:15px;color:var(--mute)}
+@media(max-width:1000px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.prods{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
+.info{display:grid;gap:22px;align-content:start}
+.info dl{margin:0;display:grid;gap:16px}
+.info dt{font:600 14px Montserrat,sans-serif;color:#8FB0FF}
+.info dd{margin:2px 0 0;font-size:18px}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border:1px solid #C9D3E5;border-radius:10px;background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+form .btn{justify-content:center}
+.ok{display:none;background:#E5F8F6;color:#00574F;border-radius:10px;padding:12px 14px;font-size:15px}
+.ok.show{display:block}
+.note{font-size:13px;color:var(--mute)}
+@media(max-width:860px){.contact .wrap,.two{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:#0A1226;color:#AEB9D3;padding:40px max(5vw,18px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer img{height:26px;width:auto}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:500}}
+</style>
+</head>
+<body>
+
+<div class="draft">Version de travail. Les éléments <span class="tbd">surlignés</span> sont provisoires et restent à confirmer.</div>
+
+<nav aria-label="Navigation principale">
+  <div class="wrap">
+    <a href="#accueil" aria-label="NEXAMIND, accueil"><img src="assets/logo-clair.svg" alt="NEXAMIND" width="160" height="40"></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#offres">Offres</a></li>
+      <li><a href="#secteurs">Secteurs</a></li>
+      <li><a href="#methode">Méthode</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn b1" href="#contact">Audit digital</a>
+  </div>
+</nav>
+
+<header class="hero band" id="accueil">
+  <div class="wrap">
+    <div class="txt">
+      <p class="tag">Agence de transformation digitale · Lubumbashi, RDC</p>
+      <h1>Un seul partenaire pour votre transformation digitale.</h1>
+      <p class="lead">Nous aidons les entreprises à construire leur image de marque, à développer leur visibilité et à moderniser leur gestion. Moins de prestataires à coordonner, une communication plus cohérente et des outils qui réduisent les tâches manuelles.</p>
+      <div class="acts">
+        <a class="btn b1" href="#contact">Demander un audit digital</a>
+        <a class="btn b2" href="#offres">Voir les offres</a>
+      </div>
+      <div class="poles"><span>Branding</span><span>Marketing</span><span>Tech</span></div>
+    </div>
+    <div class="scene" role="img" aria-label="Illustration : un tableau de bord de gestion de stock, une publication sur les réseaux sociaux et une carte de visite NEXAMIND">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><b>Stock Manager · Tableau de bord</b></div>
+        <div class="body">
+          <div class="side"><em class="on"></em><em></em><em></em><em></em><em></em></div>
+          <div class="main">
+            <div class="kpis">
+              <div class="kpi"><small>Articles</small><strong>1 284</strong></div>
+              <div class="kpi"><small>Entrées</small><strong>+312</strong></div>
+              <div class="kpi"><small>Ruptures</small><strong>3</strong></div>
+            </div>
+            <div class="chart" aria-hidden="true"><span style="height:45%"></span><span style="height:62%"></span><span style="height:54%"></span><span style="height:78%"></span><span style="height:70%"></span><span style="height:92%"></span></div>
+            <div class="rows"><div>Inventaire du mois<b>À jour</b></div><div>Factures en attente<b>2</b></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="card"><img src="assets/logo-clair.svg" alt=""></div>
+      <div class="phone"><div class="screen">
+        <div class="top"><img src="assets/symbole-sombre.svg" alt="">nexamind</div>
+        <div class="post">Votre entreprise est-elle aussi professionnelle en ligne que dans la réalité ?<small>Branding et identité visuelle</small></div>
+        <div class="likes"><span>♥ 248</span><span>31 commentaires</span></div>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="approche">
+  <div class="wrap">
+    <div class="head">
+      <h2>Nous partons de votre problème, pas de notre catalogue.</h2>
+      <p class="lead">Chaque mission suit le même fil : comprendre ce qui freine votre entreprise, proposer une réponse adaptée, puis mesurer ce que vous y gagnez.</p>
+    </div>
+    <div class="bsr">
+      <div><h3>Le besoin</h3><p>Qu'est-ce qui freine votre entreprise aujourd'hui ?</p></div>
+      <div><h3>La solution</h3><p>Comment pouvons-nous résoudre ce problème, concrètement ?</p></div>
+      <div><h3>Le résultat</h3><p>Qu'allez-vous réellement y gagner ?</p></div>
+    </div>
+    <table class="stack">
+      <thead><tr><th>Votre situation</th><th>Notre réponse</th><th>Ce que vous y gagnez</th></tr></thead>
+      <tbody id="needs"></tbody>
+    </table>
+    <p class="quote">Nous ne vendons pas un logo, mais de la crédibilité. Pas un ERP, mais une meilleure maîtrise de votre entreprise.</p>
+  </div>
+</section>
+
+<section class="band gris" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>Trois pôles, une seule équipe.</h2>
+      <p class="lead">De votre identité visuelle à vos outils de gestion, tout est coordonné au même endroit.</p>
+    </div>
+    <div class="grid3" id="poles"></div>
+  </div>
+</section>
+
+<section class="band" id="offres">
+  <div class="wrap">
+    <div class="head">
+      <h2>Abonnements de communication</h2>
+      <p class="lead">Une présence digitale professionnelle, chaque mois, sans recruter une équipe en interne.</p>
+    </div>
+    <div class="plans" id="plans"></div>
+    <p class="terms">Engagement initial de trois mois. Les budgets publicitaires Meta et Google, les déplacements hors zone, les hébergements, les licences et les productions audiovisuelles complexes sont facturés séparément. Montants en dollars américains (USD).</p>
+
+    <div class="split">
+      <div>
+        <h2 style="margin-bottom:12px">Prestations ponctuelles</h2>
+        <p class="lead" style="margin-bottom:20px">Tarifs indicatifs, ajustés après analyse de votre besoin.</p>
+        <div class="scroll"><table>
+          <thead><tr><th>Prestation</th><th class="num">Tarif indicatif</th></tr></thead>
+          <tbody id="oneoff"></tbody>
+        </table></div>
+      </div>
+      <aside class="pay">
+        <h3>Paiement des applications en trois étapes</h3>
+        <div class="steps" aria-hidden="true"><span style="width:50%;background:var(--bleu)">50 %</span><span style="width:30%;background:var(--bleu2)">30 %</span><span style="width:20%;background:var(--turq);color:var(--nuit)">20 %</span></div>
+        <dl>
+          <dt>50 % à la commande</dt><dd>Lancement du projet et cadrage détaillé.</dd>
+          <dt>30 % à la version fonctionnelle</dt><dd>Vous testez l'application avec vos données.</dd>
+          <dt>20 % à la livraison</dt><dd>Mise en service et formation de vos équipes.</dd>
+        </dl>
+        <p style="font-size:14px;color:#C4CEE4">Maintenance et assistance disponibles ensuite, à partir de 50 $ par mois.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band gris" id="secteurs">
+  <div class="wrap">
+    <div class="head">
+      <h2>Nous connaissons votre secteur.</h2>
+      <p class="lead">Une connaissance du terrain à Lubumbashi, du milieu minier au commerce, pour proposer d'abord ce qui compte pour vous.</p>
+    </div>
+    <div class="sect" id="sect"></div>
+  </div>
+</section>
+
+<section class="band nuit" id="methode">
+  <div class="wrap">
+    <div class="head">
+      <h2>Comment nous travaillons</h2>
+      <p class="lead">Avant de vous proposer quoi que ce soit, nous regardons votre entreprise de près.</p>
+    </div>
+    <ol class="method">
+      <li><h3>Échange initial</h3><p>Un premier rendez-vous de 15 minutes, sans engagement, pour comprendre vos priorités.</p></li>
+      <li><h3>Mini-audit</h3><p>Nous analysons votre image, votre présence en ligne et vos processus de gestion.</p></li>
+      <li><h3>Proposition sur mesure</h3><p>Un audit d'une page, une maquette ou une démonstration de la solution envisagée.</p></li>
+      <li><h3>Présentation</h3><p>Nous vous montrons la solution et les bénéfices attendus pour votre entreprise.</p></li>
+      <li><h3>Devis clair</h3><p>Une offre adaptée au besoin identifié, avec des étapes et des délais précis.</p></li>
+      <li><h3>Suivi et résultats</h3><p>Rapports réguliers, ajustements et accompagnement dans la durée.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="solutions">
+  <div class="wrap">
+    <div class="head">
+      <h2>Nos solutions logicielles</h2>
+      <p class="lead">Des applications prêtes à l'emploi, adaptables à votre fonctionnement. <span class="tbd">Disponibilité et tarifs à venir.</span></p>
+    </div>
+    <div class="prods" id="prods"></div>
+  </div>
+</section>
+
+<section class="band nuit contact" id="contact">
+  <div class="wrap">
+    <div class="info">
+      <h2>Parlons de votre entreprise.</h2>
+      <p class="lead">Demandez un audit digital, sans engagement. Nous revenons vers vous avec des recommandations concrètes.</p>
+      <dl>
+        <dt>WhatsApp</dt><dd><a href="#" id="wa-link" class="tbd">+243 000 000 000</a></dd>
+        <dt>E-mail</dt><dd><span class="tbd">contact@nexamind.cd</span></dd>
+        <dt>Adresse</dt><dd>Lubumbashi, Haut-Katanga, RDC <span class="tbd">(adresse précise à ajouter)</span></dd>
+        <dt>Horaires</dt><dd><span class="tbd">Lundi au samedi, 8 h à 18 h</span></dd>
+      </dl>
+    </div>
+    <form id="f" novalidate>
+      <div class="two">
+        <label>Nom complet<input id="nom" name="nom" autocomplete="name" required></label>
+        <label>Entreprise<input id="ent" name="entreprise" autocomplete="organization"></label>
+      </div>
+      <div class="two">
+        <label>Téléphone<input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="+243"></label>
+        <label>Secteur<select id="sec" name="secteur"><option value="">Choisir…</option></select></label>
+      </div>
+      <label>Votre besoin<select id="pole" name="pole">
+        <option>Audit digital</option><option>Branding et image</option><option>Marketing et réseaux sociaux</option><option>Site web</option><option>Application, ERP ou automatisation</option>
+      </select></label>
+      <label>Message<textarea id="msg" name="message" placeholder="Décrivez en quelques mots ce qui freine votre entreprise."></textarea></label>
+      <button class="btn b1" type="submit">Envoyer sur WhatsApp</button>
+      <p class="ok" id="ok" role="status"></p>
+      <p class="note">Le formulaire prépare un message WhatsApp que vous envoyez vous-même.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-sombre.svg" alt="NEXAMIND">
+    <p>Votre image. Votre croissance. Votre performance.</p>
+    <p>© <span id="yr"></span> NEXAMIND · Lubumbashi, RDC</p>
+  </div>
+</footer>
+
+<script>
+{
+const WA = "243000000000"; // À REMPLACER par le vrai numéro WhatsApp Business
+const needs = [
+  ["Image peu professionnelle","Refonte graphique","Crédibilité"],
+  ["Manque de visibilité","Marketing digital","Notoriété"],
+  ["Publications irrégulières","Community management","Présence constante"],
+  ["Peu de prospects","Campagnes publicitaires","Opportunités commerciales"],
+  ["Gestion manuelle du stock","Application de gestion","Moins d'erreurs"],
+  ["Difficulté à suivre les véhicules","Gestion de flotte","Meilleur contrôle"],
+  ["Facturation désorganisée","Logiciel de facturation","Gain de temps"],
+  ["Données dispersées","ERP centralisé","Meilleures décisions"],
+  ["Tâches répétitives","Automatisation","Productivité"]
+];
+const ico = {
+  brand:'<svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>',
+  mkt:'<svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+  tech:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2"/></svg>'
+};
+const poles = [
+  {i:"brand",t:"Branding & Image",v:"Construire une image professionnelle",l:["Création et refonte de logo","Charte graphique et identité visuelle","Company Profile, catalogues et affiches","Photographie et vidéo corporate","Supports de communication"]},
+  {i:"mkt",t:"Marketing & Communication",v:"Développer la visibilité et attirer des clients",l:["Gestion des réseaux sociaux","Création de contenu et motion design","Stratégie de communication","Campagnes publicitaires","SEO et suivi des performances"]},
+  {i:"tech",t:"Technologie & Digitalisation",v:"Améliorer la performance de l'entreprise",l:["Sites web professionnels","Applications métier sur mesure","ERP, stock, flotte, facturation","Tableaux de bord","Automatisation et assistants IA"],p:1}
+];
+const plans = [
+  {n:"Essential",pr:250,d:"Pour professionnaliser sa présence digitale.",l:["Audit initial","Gestion de 2 réseaux sociaux","8 publications graphiques par mois","Rédaction des contenus","Calendrier éditorial et programmation","Rapport mensuel simplifié"]},
+  {n:"Growth",pr:500,d:"Pour gagner en visibilité et attirer des prospects.",top:1,l:["Gestion de 3 réseaux sociaux","12 publications et 4 vidéos courtes par mois","1 session de création de contenu","Stratégie marketing mensuelle","Gestion des commentaires et messages","2 campagnes publicitaires","Rapport mensuel de performance"]},
+  {n:"Premium",pr:800,d:"Pour externaliser l'essentiel de sa communication.",l:["Gestion de 4 réseaux sociaux","16 publications et 8 vidéos courtes par mois","2 sessions de création de contenu","Photographie corporate","Stratégie de communication complète","4 campagnes publicitaires","Mises à jour mineures du site, suivi SEO","Rapport détaillé et réunion mensuelle"]}
+];
+const oneoff = [
+  ["Création de logo","100 – 250 $"],["Identité visuelle complète","250 – 600 $"],["Company Profile","200 – 500 $"],
+  ["Site web vitrine","500 – 1 200 $"],["Site web avancé","1 200 – 3 000 $"],["Production vidéo corporate","300 – 1 500 $"],
+  ["Application de facturation","500 – 1 500 $"],["Application de gestion de stock","800 – 2 500 $"],["Application de gestion de flotte","1 000 – 3 500 $"],
+  ["ERP personnalisé","dès 2 500 $"],["Automatisation et agents IA","Sur devis"],["Maintenance informatique","dès 50 $/mois"]
+];
+const sect = [
+  ["Sous-traitants miniers","Company Profile, site web, ERP",1],["Transport et logistique","Gestion de flotte et de carburant",1],
+  ["Commerces et distributeurs","Gestion de stock et facturation",1],["Restaurants et hôtels","Marketing et visibilité"],
+  ["Cliniques et hôpitaux","Applications de gestion et communication"],["Immobilier","Site web, publicité, suivi des prospects"],
+  ["Construction","Gestion de projets et des dépenses"],["Cabinets de conseil","Branding, site web et LinkedIn"]
+];
+const prods = [
+  ["Fleet Manager","Véhicules, carburant, maintenance, chauffeurs et dépenses."],
+  ["Stock Manager","Stocks, inventaires, fournisseurs, entrées et sorties."],
+  ["Invoice Manager","Devis, factures, clients, paiements et créances."],
+  ["Business Manager","ERP modulaire pour PME, toutes vos opérations centralisées."]
+];
+const $ = id => document.getElementById(id);
+$("needs").innerHTML = needs.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+$("poles").innerHTML = poles.map(p => `<article class="pole${p.p?" prio":""}"><div class="ico">${ico[p.i]}</div>${p.p?'<span class="pill">Pôle prioritaire</span>':""}<h3>${p.t}</h3><p class="val">${p.v}</p><ul>${p.l.map(x=>`<li>${x}</li>`).join("")}</ul></article>`).join("");
+$("plans").innerHTML = plans.map(p => `<article class="plan${p.top?" top":""}">${p.top?'<span class="pill">Le plus demandé</span>':'<span></span>'}<h3>${p.n}</h3><p class="price">${p.pr} $<small> / mois</small></p><ul>${p.l.map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn ${p.top?"b1":"b2"}" href="#contact" data-plan="${p.n}">Choisir ${p.n}</a></article>`).join("");
+document.querySelectorAll(".plan p.price").forEach((el,i)=>el.insertAdjacentHTML("afterend",`<p>${plans[i].d}</p>`));
+$("oneoff").innerHTML = oneoff.map(r => `<tr><td>${r[0]}</td><td class="num">${r[1]}</td></tr>`).join("");
+$("sect").innerHTML = sect.map(s => `<div class="sec${s[2]?" focus":""}"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("prods").innerHTML = prods.map(p => `<div class="prod"><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join("");
+$("sec").insertAdjacentHTML("beforeend", sect.map(s=>`<option>${s[0]}</option>`).join("") + "<option>Autre</option>");
+$("yr").textContent = new Date().getFullYear();
+$("wa-link").href = "https://wa.me/" + WA;
+for (const tr of document.querySelectorAll(".stack tbody tr")) {
+  const h = [...tr.closest("table").querySelectorAll("thead th")].map(t=>t.textContent);
+  [...tr.cells].forEach((c,i)=>c.dataset.l = h[i] || "");
+}
+document.querySelectorAll("[data-plan]").forEach(a => a.addEventListener("click", () => {
+  $("msg").value = "Bonjour, je suis intéressé(e) par l'abonnement " + a.dataset.plan + ".";
+}));
+$("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const nom = $("nom").value.trim();
+  if (!nom) { $("nom").focus(); $("ok").textContent = "Merci d'indiquer votre nom."; $("ok").classList.add("show"); return; }
+  const lines = ["Bonjour NEXAMIND,", "Nom : " + nom];
+  if ($("ent").value.trim()) lines.push("Entreprise : " + $("ent").value.trim());
+  if ($("tel").value.trim()) lines.push("Téléphone : " + $("tel").value.trim());
+  if ($("sec").value) lines.push("Secteur : " + $("sec").value);
+  lines.push("Besoin : " + $("pole").value);
+  if ($("msg").value.trim()) lines.push("", $("msg").value.trim());
+  const url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n"));
+  $("ok").innerHTML = 'Votre message est prêt. <a href="' + url + '" target="_blank" rel="noopener">Ouvrir WhatsApp pour l\'envoyer</a>.';
+  $("ok").classList.add("show");
+});
+}
+</script>
+</body>
+</html>

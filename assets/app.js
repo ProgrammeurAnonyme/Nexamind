@@ -1,6 +1,6 @@
 {
 document.documentElement.classList.remove("no-js");
-const WA = "243000000000"; // À REMPLACER par le vrai numéro WhatsApp Business (sans + ni espaces)
+const WA = "243966824249"; // WhatsApp NEXAMIND (sans + ni espaces)
 const $ = id => document.getElementById(id);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 

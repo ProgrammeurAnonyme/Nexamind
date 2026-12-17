@@ -409,12 +409,13 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 
 /* ===== Réalisations clients ===== */
-.clogos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:56px}
+.clogos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:56px}
 .clogos>div{height:120px;border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#fff}
 .clogos img{height:64px;width:auto}
 .clogos .lw{background:#14275C;color:#fff;flex-direction:row;flex-wrap:wrap;column-gap:6px}
 .clogos .lw b{font:italic 900 44px/1 Montserrat,sans-serif}.clogos .lw span{font:700 15px Montserrat,sans-serif}
-.clogos small{flex-basis:100%;text-align:center;font:600 11px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.clogos .lw small{flex-basis:100%}
+.clogos small{text-align:center;font:600 11px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .clogos .lw small{color:#F6A54A}
 .clogos .us{background:var(--gris)}.clogos .us b{font:800 26px Montserrat,sans-serif;letter-spacing:.2em}.clogos .us small{color:var(--turq)}
 .case{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,4vw,56px);align-items:center;margin-bottom:72px}
@@ -446,4 +447,5 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 .encours{display:flex;gap:24px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:24px 28px;flex-wrap:wrap}
 .encours>div{flex:1;min-width:240px}.encours p{color:var(--mute)}
 .encours .pill{background:#FFF1D6;color:#A86A00;font:700 12px Montserrat,sans-serif;border-radius:99px;padding:6px 14px;letter-spacing:.06em;text-transform:uppercase}
-@media (max-width:860px){.case{grid-template-columns:1fr}.case.rev .case-vis{order:0}.clogos{grid-template-columns:1fr}.case-vis .ph{right:8px;bottom:-16px;width:28%}.ru-row img{height:170px}}
+.case-vis.tev{background:linear-gradient(135deg,#1A1A1D,#3A1518)}
+@media (max-width:860px){.case{grid-template-columns:1fr}.case.rev .case-vis{order:0}.clogos{grid-template-columns:1fr 1fr}.case-vis .ph{right:8px;bottom:-16px;width:28%}.ru-row img{height:170px}}
